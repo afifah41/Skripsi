@@ -175,8 +175,8 @@
         <section class="canvas-panel" id="canvas-container">
             <!-- Banner Putih di Atas (Muncul saat bagian model diklik) -->
             <div class="top-part-banner" id="part-banner">
-                <div class="banner-title" id="banner-title">Skull</div>
-                <div class="banner-subtitle" id="banner-subtitle">Frontal bone</div>
+                <div class="banner-title" id="banner-title">Cardiovaskular</div>
+                <div class="banner-subtitle" id="banner-subtitle">Cardiovaskular</div>
             </div>
         </section>
     </main>
@@ -312,13 +312,10 @@
                     selectedMesh.material.color.setHex(0xe5c07b);
                 }
 
-                let categoryTitle = "Skull";
+                let categoryTitle = "Cardiovaskular";
                 let partSubtitle = cleanAnatomyName(rawName);
 
-                if (materialName.includes("Cartilage")) {
-                    categoryTitle = "Cartilage";
-                }
-
+    
                 bannerTitle.textContent = categoryTitle;
                 bannerSubtitle.textContent = partSubtitle;
                 partBanner.classList.add("visible");
